@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 3rd-year Software Engineering student at **Bahir Dar University**.
+- 🎓 4rd-year Software Engineering student at **Bahir Dar University**.
 - 💻 Passionate about building modern, responsive, and user-friendly web applications.
 - 🌱 Currently improving my skills in **Full-Stack Development and AI Integration**.
 - 🔭 Working on real-world projects using React, Node.js, and MongoDB.
